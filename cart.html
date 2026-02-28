@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة التسوق | Doctor - متجر الجوالات الفاخر</title>
+    <meta name="description" content="سلة التسوق - راجع منتجاتك وأكمل طلبك بسهولة.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/cart.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="فوتو1 لوجو.png">
+</head>
+<body>
+    <!-- Page Wrapper -->
+    <div class="page-wrapper">
+        
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="navbar-logo">
+                    <img src="فوتو1 لوجو.png" alt="Doctor">
+                    <span>Doctor</span>
+                </a>
+                
+                <ul class="navbar-nav">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="sales.html">المبيعات</a></li>
+                    <li><a href="software.html">البرمجة</a></li>
+                    <li><a href="maintenance.html">الصيانة</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+                
+                <div class="navbar-actions">
+                    <div class="search-container">
+                        <input type="text" class="search-input" placeholder="البحث...">
+                        <button class="search-btn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                            </svg>
+                        </button>
+                        <div class="search-results"></div>
+                    </div>
+                    
+                    <a href="cart.html" class="cart-icon" style="background: var(--color-purple-primary);">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <path d="M16 10a4 4 0 01-8 0"/>
+                        </svg>
+                        <span class="cart-count" style="display: none;">0</span>
+                    </a>
+                    
+                    <button class="mobile-menu-btn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Cart Page -->
+        <main class="cart-page">
+            <div class="container">
+                <div class="cart-header scroll-animate">
+                    <h1>سلة <span class="text-gradient">التسوق</span></h1>
+                    <p>راجع منتجاتك وأكمل طلبك بسهولة</p>
+                </div>
+                
+                <div class="cart-container">
+                    <!-- Cart Items -->
+                    <div class="cart-items scroll-animate-left" id="cart-items">
+                        <!-- Cart items will be rendered here by JavaScript -->
+                        <div class="empty-cart">
+                            <div class="empty-cart-icon">
+                                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                                    <line x1="3" y1="6" x2="21" y2="6"/>
+                                    <path d="M16 10a4 4 0 01-8 0"/>
+                                </svg>
+                            </div>
+                            <h2>السلة فارغة</h2>
+                            <p>لم تقم بإضافة أي منتجات إلى السلة بعد</p>
+                            <a href="sales.html" class="btn btn-primary btn-lg">تصفح المنتجات</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Cart Summary -->
+                    <div class="cart-summary scroll-animate-right" id="cart-summary" style="display: none;">
+                        <!-- Summary will be rendered here by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img src="فوتو1 لوجو.png" alt="Doctor">
+                        <p>Doctor - وجهتك الأولى للجوالات الفاخرة والخدمات التقنية في سلطنة عمان.</p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="WhatsApp">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="footer-title">روابط سريعة</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">الرئيسية</a></li>
+                            <li><a href="sales.html">المبيعات</a></li>
+                            <li><a href="software.html">البرمجة</a></li>
+                            <li><a href="maintenance.html">الصيانة</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="footer-title">خدماتنا</h4>
+                        <ul class="footer-links">
+                            <li><a href="maintenance.html">تغيير الشاشات</a></li>
+                            <li><a href="maintenance.html">تغيير البطاريات</a></li>
+                            <li><a href="software.html">فك القيود</a></li>
+                            <li><a href="software.html">استعادة البيانات</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="footer-title">تواصل معنا</h4>
+                        <ul class="footer-links">
+                            <li>📍 مسقط، سلطنة عمان</li>
+                            <li>📱 +968 9123 4567</li>
+                            <li>✉️ info@doctor.om</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="footer-copyright">© 2025 Doctor. جميع الحقوق محفوظة.</p>
+                    <button class="logout-btn btn btn-outline btn-sm">تسجيل الخروج</button>
+                </div>
+            </div>
+        </footer>
+        
+        <!-- Admin Floating Button -->
+        <button class="admin-float-btn" title="لوحة التحكم">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/>
+            </svg>
+        </button>
+        
+        <!-- Admin Password Modal -->
+        <div class="modal-overlay" id="admin-modal">
+            <div class="modal">
+                <button class="modal-close">✕</button>
+                <h3 class="modal-title">لوحة التحكم</h3>
+                <p style="text-align: center; color: var(--color-text-secondary); margin-bottom: 1.5rem;">
+                    أدخل كلمة المرور للوصول إلى لوحة التحكم
+                </p>
+                <div class="form-group">
+                    <input type="password" id="admin-password" class="form-input" placeholder="كلمة المرور" style="text-align: center;">
+                </div>
+                <button class="btn btn-primary" id="admin-submit" style="width: 100%;">دخول</button>
+                <p style="text-align: center; color: var(--color-text-muted); margin-top: 1rem; font-size: 0.875rem;"></p>
+            </div>
+        </div>
+        
+    </div>
+    
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/search.js"></script>
+</body>
+</html>
